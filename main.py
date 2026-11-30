@@ -7,7 +7,7 @@ constant in this file, so every run produces byte-identical output.
 
 import os
 
-BIO = "Looking for love. Fair warning: I can't commit to a straight line. I bump into everything and call it exploring the relationship."
+BIO = "Looking for love. Fair warning: I can't commit to a straight line — I bump into everything and call it exploring the relationship."
 
 OUTPUT_DIR = "/output"
 OUTPUT_PATH = os.path.join(OUTPUT_DIR, "entry.txt")
